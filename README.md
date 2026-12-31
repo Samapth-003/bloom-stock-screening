@@ -1,6 +1,6 @@
 # Bloom Stock Screening
 
-Phase 2 · Function 05 · [Open the fictional demo](https://samapth-003.github.io/bloom-terminal/?module=05)
+Phase 2 · Function 05 · [Open the fictional demo](https://samapth-003.github.io/bloom-infrastructure/?module=05)
 
 Filter the company directory by sector and minimum quarterly revenue in ₹ crore. Only companies with a quote and a statement are counted.
 
@@ -28,4 +28,4 @@ Upstream data comes from [01](https://github.com/Samapth-003/bloom-real-time-mar
 
 
 
-[The integrated dashboard](https://github.com/Samapth-003/bloom-terminal) pins this package by commit. Test changes here first, update its pin, then rebuild the dashboard. Examples are fictional and for descriptive research only.
+[The integrated dashboard](https://github.com/Samapth-003/bloom-infrastructure/tree/main/terminal) includes this package. Test changes here, update the copy under `terminal/packages` and rebuild the dashboard. Examples are fictional and for descriptive research only.
