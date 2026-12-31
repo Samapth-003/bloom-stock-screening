@@ -1,0 +1,20 @@
+{
+  "name": "bloom-stock-screening",
+  "version": "0.1.0",
+  "description": "Bloom Stock Screening",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test index.test.js",
+    "example": "node cli.js example.json"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": "github:Samapth-003/bloom-stock-screening",
+  "files": [
+    "index.js",
+    "cli.js",
+    "example.json"
+  ]
+}
